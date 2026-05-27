@@ -42,36 +42,34 @@ function addUserToCometChatPro($id)
 
     if (!empty($user_info) && property_exists($user_info, 'data')) {
         $username = '';
-        if (empty($username)) {
-            $username = trim($user_info->first_name . ' ' . $user_info->last_name);
-        }
+        // if (empty($username)) {
+        //     $username = trim($user_info->first_name . ' ' . $user_info->last_name);
+        // }
         if (empty($username)) {
             $username = $user_info->user_login;
             if(strpos($username, '@') !== false){
 	           $username = strstr($username, '@', true);
             }
         }
-        $profile_type = 'livewire-member';
-        if (function_exists('bp_get_member_type')) {
-          $profile_type_bb = bp_get_member_type($id);
-          if(!empty($profile_type_bb)){
-             $profile_type = $profile_type_bb;
+         $profile_type = 'livewire-member';
+         $profile_type_bb = bp_get_member_type($id);
+         if(!empty($profile_type_bb)){
+            $profile_type = $profile_type_bb;
+         }
+         $pronouns = lw_get_pronouns_for_cometchat($id);
+          if (!empty($pronouns) && strpos($username, '(') === false && strpos($username, '[') === false) {
+             $username = $username . ' (' . $pronouns . ')';
           }
-        }
-        $pronouns = lw_get_pronouns_for_cometchat($id);
-        if (!empty($pronouns) && strpos($username, '(') === false && strpos($username, '[') === false) {
-          $username = $username . ' (' . $pronouns . ')';
-        }
-        $result = callCometChatProAPI(
-            'users',
-            [
-                'uid' => $id,
-                'name' => $username,
-                'avatar' => $avatar,
-                'role' => $profile_type,
-                'withAuthToken'=>true,
-            ]
-        );
+          $result = callCometChatProAPI(
+             'users',
+             [
+                 'uid' => $id,
+                 'name' => $username,
+                 'avatar' => $avatar,
+                 "role"=>$profile_type ,
+                 'withAuthToken'=>true,
+             ]
+         );
         $result = json_decode(wp_remote_retrieve_body($result));
 
         if (!empty($result)) {
@@ -93,29 +91,20 @@ function addUserToCometChatPro($id)
   }
 
   $authToken = get_user_meta( $id, 'cometchat_pro_authtoken_'.$appid, true );
-  $createAuthToken = true;
 
-  if (!empty($authToken)) {
+  if (empty($authToken)) {
     $result = callCometChatProAPI(
-      'users/' . $id . '/auth_tokens/' . $authToken,
-      [],
-      'GET'
+        'users/' . $id . '/auth_tokens',
+        []
     );
     $result = json_decode(wp_remote_retrieve_body($result));
-    if (!empty($result) && property_exists($result, 'data') && property_exists($result->data, 'authToken')) {
-      $createAuthToken = false;
-    }
-  }
-  
-  if ($createAuthToken) {
-    $result = callCometChatProAPI(
-      'users/' . $id . '/auth_tokens/',
-      [],
-    );
-    $result = json_decode(wp_remote_retrieve_body($result));
+
     $authToken = $result->data->authToken;
     update_user_meta( $id, 'cometchat_pro_authtoken_'.$appid, $authToken );
+
   }
+
+
 }
 
 add_action('wp_login', 'addUserToCometChatProPreCheck', 10, 2);
@@ -126,46 +115,51 @@ add_action('user_register', 'addUserToCometChatPro');
 function updateUserInCometChatPro($id)
 {
     addUserToCometChatPro($id); // Add user if they do not exist
-
     $user_info = get_userdata($id);
     $avatar = get_avatar_url($id);
     $avatar = !empty(getUserAvatarForCometChatPro($id)) ? getUserAvatarForCometChatPro($id) : $avatar;
     $avatar = validateAvatarURL($avatar);
-
     if (!empty($user_info)) {
         $username = '';
-        if (empty($username)) {
-            $username = trim($user_info->first_name . ' ' . $user_info->last_name);
-        }
+        // if (empty($username)) {
+        //     $username = trim($user_info->first_name . ' ' . $user_info->last_name);
+        // }
         if (empty($username)) {
             $username = $user_info->user_login;
             if(strpos($username, '@') !== false){
 	           $username = strstr($username, '@', true);
             }
         }
-        $profile_type = '';
-        if (function_exists('bp_get_member_type')) {
-          $profile_type = bp_get_member_type($id);
+        
+        $profile_type = bp_get_member_type( $id);
+        if(!empty($profile_type)){
+            $payload = array(
+                'name' => $username,
+                'avatar' => $avatar,
+                'role' => $profile_type
+            );
         }
+         if(empty($profile_type)){
+            $payload = array(
+                'name' => $username,
+                'avatar' => $avatar
+            );
+        }
+        
         $pronouns = lw_get_pronouns_for_cometchat($id);
-        $final_name = $username;
-        if (!empty($pronouns) && strpos($final_name, '(') === false && strpos($final_name, '[') === false) {
-          $final_name = $final_name . ' (' . $pronouns . ')';
+        if (!empty($pronouns)) {
+            $payload['name'] = (strpos($username, '(') === false && strpos($username, '[') === false)
+                ? $username . ' (' . $pronouns . ')' 
+                : $username;
         }
-        $payload = [
-          'name' => $final_name,
-          'avatar' => $avatar,
-        ];
-        if (!empty($profile_type)) {
-          $payload['role'] = $profile_type;
-        }
-
+        
         $result = callCometChatProAPI(
             'users/' . $id,
-            $payload,
+             $payload,
             'PUT'
         );
         $result = json_decode(wp_remote_retrieve_body($result));
+        
     }
 }
 
@@ -183,6 +177,7 @@ function addFriendsInCometChatPro($args)
     $record = $result[0];
     $initiator_user_id = $record->initiator_user_id;
     $friend_user_id = $record->friend_user_id;
+    $is_confirmed = $record->is_confirmed;
 
     $result = callCometChatProAPI(
         'users/' . $initiator_user_id . '/friends',
@@ -270,22 +265,92 @@ function callCometChatProAPI($action, $data, $method = 'POST') {
     }
 
     $url = "https://api-".$cometchat_pro_region.".cometchat.io/v".$cometchat_pro_version.".0/".$action;
-    $args = array(
-        'method' => $method,
-        'headers' => array(
-            'Content-Type' => 'application/json',
-            'Accept' => 'application/json',
-            'appid' => $cometchat_pro_appid,
-            'apiKey' => $cometchat_pro_apikey,
-        ),
-    );
-    if ($method !== 'GET' && !empty($data)) {
-        $args['body'] = json_encode($data);
+
+    if($method == "GET") {
+        return $result = wp_remote_get($url, array(
+                'method'    => $method,
+                'headers'   => array(
+                    'Content-Type'  =>  'application/json',
+                    'Accept'  =>  'application/json',
+                    'appid' => $cometchat_pro_appid,
+                    'apiKey' => $cometchat_pro_apikey
+                )
+            )
+        );
     }
-    return wp_remote_request($url, $args);
+
+    return $result = wp_remote_post($url, array(
+                'method'    => $method,
+                'body'      => json_encode($data),
+                'headers'   => array(
+                    'Content-Type'  =>  'application/json',
+                    'Accept'  =>  'application/json',
+                    'appid' => $cometchat_pro_appid,
+                    'apiKey' => $cometchat_pro_apikey
+                )
+            )
+        );
 
 }
 
+function deactive($user_id){
+    $cometchat_pro_appid = get_option('cometchat_pro_appid');
+    $cometchat_pro_apikey = get_option('cometchat_pro_apikey');
+    $cometchat_pro_region = get_option('cometchat_pro_region');
+    $cometchat_pro_version = get_option('cometchat_pro_version');
+
+    $url ="https://".$cometchat_pro_appid.".api-us.cometchat.io/v3/users";
+    $method="DELET"."E";
+    $data=array(
+        "uidsToDeactivate"=>[$user_id],
+    );
+    $data=(object)$data;
+    return $result = wp_remote_post($url, array(
+                'method'    => $method,
+                'body'      => json_encode($data),
+                'headers'   => array(
+                    'Content-Type'  =>  'application/json',
+                    'Accept'  =>  'application/json',
+                    'apiKey' => $cometchat_pro_apikey
+                )
+            )
+        );
+}
+//delete a user when user is deleted in WP
+
+function cometchat_delete($user_id){
+    $cometchat_pro_appid = get_option('cometchat_pro_appid');
+    $cometchat_pro_apikey = get_option('cometchat_pro_apikey');
+    $cometchat_pro_region = get_option('cometchat_pro_region');
+    $cometchat_pro_version = get_option('cometchat_pro_version');
+
+     $url ="https://".$cometchat_pro_appid.".api-us.cometchat.io/v3/users/$user_id";
+     $method="DELET"."E";
+     $data=array(
+        "permanent"=>true,
+     );
+     $data=(object)$data;
+     $result = wp_remote_post($url, array(
+                'method'    => $method,
+                'body'      => json_encode($data),
+                'headers'   => array(
+                    'Content-Type'  =>  'application/json',
+                    'Accept'  =>  'application/json',
+                    'apiKey' => $cometchat_pro_apikey
+                )
+            )
+     );
+
+    if (is_wp_error($response)) {
+        error_log("CometChat API request failed: " . $response->get_error_message());
+        file_put_contents( plugin_dir_path(__FILE__) . 'cometchat-log.txt', 'delete user faild'.$user_id, FILE_APPEND);
+        return;
+    }
+    return;
+}
+add_action('delete_user', 'cometchat_delete', 10, 1);
+
+// Helper: Get pronouns for CometChat (respect visibility: only Public and All Members)
 function lw_get_pronouns_for_cometchat($user_id) {
     $pronouns = '';
     if (function_exists('xprofile_get_field_id_from_name')) {
@@ -303,15 +368,19 @@ function lw_get_pronouns_for_cometchat($user_id) {
     return $pronouns;
 }
 
-function lw_update_cometchat_user_metadata_by_user_id($user_id) {
+// Pronouns
+function updateCometChatUserMetadata($user_login, $user) {
+    $user_id = $user->ID;
+
     $result = callCometChatProAPI(
-        'users/' . $user_id,
-        [],
-        'GET'
-    );
+            'users/'.$user_id,
+            [],
+            'GET'
+        );
     $result = json_decode(wp_remote_retrieve_body($result));
 
     $cometchat_metadata = new stdClass();
+    
     if (isset($result->data->metadata) && is_object($result->data->metadata)) {
         $cometchat_metadata = $result->data->metadata;
     }
@@ -321,33 +390,50 @@ function lw_update_cometchat_user_metadata_by_user_id($user_id) {
     $allowed_visibilities = array('public', 'loggedin');
 
     if (in_array($visibility, $allowed_visibilities, true)) {
-        $pronouns = function_exists('xprofile_get_field_data') ? xprofile_get_field_data('Pronouns', $user_id) : '';
+        $pronouns = xprofile_get_field_data('Pronouns', $user_id);
         if (is_string($pronouns) && strlen(trim($pronouns)) > 0) {
             $cometchat_metadata->pronouns = trim($pronouns);
         } else {
             $cometchat_metadata->pronouns = null;
         }
     } else {
-        $cometchat_metadata->pronouns = null;
+        // When visibility is not Public or All Members (e.g., Only Me or Friends), clear pronouns in CometChat
+        $cometchat_metadata -> pronouns = null;
     }
 
-    callCometChatProAPI(
+    $response = callCometChatProAPI(
         'users/' . $user_id,
         [
             'metadata' => $cometchat_metadata,
         ],
         'PUT'
     );
+    $response = json_decode(wp_remote_retrieve_body($response));  
+
+    // $user_meta = get_user_meta( $user_id );
+    // $description = 'No Description';
+
+    // if (isset($user_meta['description'])) {
+    //     if (isset($user_meta['description'][0])) {
+    //         $description = $user_meta['description'][0];
+    //     }
+    // }
+
+    // if ( function_exists('bp_xprofile_get_groups') ) {
+    //     $fileds = bp_xprofile_get_groups(array(
+    //         'fetch_fields' => true,
+    //         'fetch_field_data' => true,
+    //         'user_id' => $user_id,
+    //     ));
+    // }
+
+
+    error_log('CometChat API Raw Response Body Pronouns: ' 
+    . print_r($cometchat_metadata, true)
+    );
+    error_log('CometChat API Response: ' 
+    . print_r($response, true)
+    );
 }
 
-function lw_update_cometchat_user_metadata($user_login, $user) {
-    $user_id = $user->ID;
-    lw_update_cometchat_user_metadata_by_user_id($user_id);
-}
-
-function lw_update_cometchat_user_metadata_profile_update($user_id) {
-    lw_update_cometchat_user_metadata_by_user_id($user_id);
-}
-
-add_action('wp_login', 'lw_update_cometchat_user_metadata', 20, 2);
-add_action('profile_update', 'lw_update_cometchat_user_metadata_profile_update', 20, 1);
+add_action('wp_login', 'updateCometChatUserMetadata', 20, 2);

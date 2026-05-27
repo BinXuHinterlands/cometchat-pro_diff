@@ -72,7 +72,7 @@ if (get_option('cometchat_pro_version')) {
 				</div>
 				<div style="margin-bottom: 50px;">
 					<h2>
-						API Version
+						App Version
 					</h2>
 					<p>
 						<em>CometChat Dashboard -> App -> Credentials</em>
@@ -81,13 +81,10 @@ if (get_option('cometchat_pro_version')) {
 						<select id="cometchat_pro_version">
 							<?php foreach($versions as $version => $selected): ?>
 							<option value="<?php echo $version; ?>" <?php echo $selected;?>>
-								<?php echo $version; if($version=='2'){ echo " (Legacy)"; } ?>
+								<?php echo $version; ?>
 							</option>
 							<?php endforeach; ?>
 						</select>
-					</p>
-					<p>
-						<em>Do not modify this unless you know what you're doing.</em>
 					</p>
 				</div>
 				<div style="margin-bottom: 50px;">
@@ -101,6 +98,21 @@ if (get_option('cometchat_pro_version')) {
 						<input type="text" id="cometchat_pro_apikey" value="<?php echo get_option('cometchat_pro_apikey');?>" style="width: 250px;" placeholder="Your API Key">
 					</p>
 				</div>
+				<!--turn off chat-->
+				<div style="margin-bottom: 50px;">
+					<h2>
+						Turn on/Off Chat
+					</h2>
+					<p>
+						<em>Turn on/Off Chat</em>
+					</p>
+					<p style="margin-top: 20px;">
+						<label for="chat_status">
+                <input type="checkbox" id="chat_status" name="chat_status" value="1" <?php checked(1, get_option("chat_status", 0)); ?> />
+                Enable Chat
+            </label>
+					</p>
+				</div>
 				<hr/>
 				<div style="margin-bottom: 50px;margin-top:50px;">
 					<h2>
@@ -110,7 +122,7 @@ if (get_option('cometchat_pro_version')) {
 						<em>Paste the CometChat Shortcode (or leave blank if you do not want CometChat sitewide)</em>
 					</p>
 					<p style="margin-top: 20px;">
-						<textarea id="cometchat_pro_footer" placeholder="[cometchat ...]" cols=80 rows=3><?php echo get_option('cometchat_pro_footer');?></textarea>
+						<textarea id="cometchat_pro_footer" placeholder="[cometchat-pro ...]" cols=80 rows=3><?php echo get_option('cometchat_pro_footer');?></textarea>
 					</p>
 				</div>
 
