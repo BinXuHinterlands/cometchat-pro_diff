@@ -1,11 +1,11 @@
 <?php
 
 /**
-* Plugin Name: CometChat
+* Plugin Name: CometChat (DO NOT UPGRADE!)
 * Description: Voice, video & text chat for your WordPress site
-* Version: 0.0.14
-* Author: CometChat
-* Author URI: https://www.cometchat.com
+* Version: 0.0.11
+* Author: lw
+* Author URI: 
 */
 
 // Set this from '0' to '1' if the CometChat team asks you to
@@ -18,6 +18,11 @@ include_once(ABSPATH.'wp-admin'.DIRECTORY_SEPARATOR.'includes'.DIRECTORY_SEPARAT
 include_once(plugin_dir_path( __FILE__ ).'includes/sync.php');
 include_once(plugin_dir_path( __FILE__ ).'includes/shortcode.php');
 include_once(plugin_dir_path( __FILE__ ).'includes/kernl-update-checker/kernl-update-checker.php');
+include_once(plugin_dir_path( __FILE__ ).'includes/liveStreamShortcode.php');
+include_once(plugin_dir_path( __FILE__ ).'includes/fullScreenVersionShortcode.php');
+include_once(plugin_dir_path( __FILE__ ).'includes/csvDownloadShortcode.php');
+include_once(plugin_dir_path( __FILE__ ).'API.php');
+include_once(plugin_dir_path( __FILE__ ).'chat_csv.php');
 
 // Active CometChat
 
@@ -65,15 +70,31 @@ function updateCometChatProSettings() {
 	$cometchat_pro_region = !empty($_POST['cometchat_pro_region']) ? $_POST['cometchat_pro_region'] : '';
 	$cometchat_pro_version = !empty($_POST['cometchat_pro_version']) ? $_POST['cometchat_pro_version'] : '';
 	$cometchat_pro_footer = !empty($_POST['cometchat_pro_footer']) ? $_POST['cometchat_pro_footer'] : '';
+  $chat_status = !empty($_POST['chat_status']) ? $_POST['chat_status'] : '0';
 
 	update_option( 'cometchat_pro_appid' , $cometchat_pro_appid);
 	update_option( 'cometchat_pro_apikey' , $cometchat_pro_apikey);
 	update_option( 'cometchat_pro_region' , $cometchat_pro_region);
 	update_option( 'cometchat_pro_version' , $cometchat_pro_version);
 	update_option( 'cometchat_pro_footer' , $cometchat_pro_footer);
+  update_option( 'chat_status' , $chat_status);
 
 	addUserToCometChatPro(get_current_user_id());
-
+	//remove chat permission when chat_status != 1
+	if(empty($_POST['chat_status'])){
+		$data =array ("featuresToRestrict"=>["createMessage"]);
+		$result = callCometChatProAPI('roles/livewire-member/restrictedfeatures',$data);
+		$result = callCometChatProAPI('roles/default/restrictedfeatures',$data);
+		// error_log(wp_remote_retrieve_body($result));
+	}
+	//add chat permission when chat_status == 1
+	if(!empty($_POST['chat_status'])){
+		$data =array ("featuresToAllow"=>["createMessage"]);
+		$result = callCometChatProAPI('roles/livewire-member/restrictedfeatures',$data,$method = 'DELETE');
+			$result = callCometChatProAPI('roles/default/restrictedfeatures',$data,$method = 'DELETE');
+		// error_log(wp_remote_retrieve_body($result));
+	}
+	
 	header('Content-Type: application/json');
 	echo json_encode(array('success' => 'CometChat Settings Updated Successfully'));
 	wp_die();
@@ -81,53 +102,14 @@ function updateCometChatProSettings() {
 
 add_action( 'wp_ajax_cometchat_pro_settings', 'updateCometChatProSettings' );
 
-function lw_cometchat_auth() {
-	if ( ! is_user_logged_in() ) {
-		wp_send_json_error( array( 'message' => 'not_logged_in' ), 401 );
-	}
-
-	$app_id = get_option( 'cometchat_pro_appid' );
-	$region = get_option( 'cometchat_pro_region' );
-	$chat_status = get_option( 'chat_status' );
-
-	if ( ! is_string( $app_id ) || $app_id === '' || ! is_string( $region ) || $region === '' ) {
-		wp_send_json_error( array( 'message' => 'missing_cometchat_settings' ), 500 );
-	}
-
-	if ( (string) $chat_status !== '1' ) {
-		wp_send_json_error( array( 'message' => 'chat_closed' ), 403 );
-	}
-
-	$user_id = get_current_user_id();
-	if ( function_exists( 'addUserToCometChatPro' ) ) {
-		addUserToCometChatPro( $user_id );
-	}
-
-	$auth_token = get_user_meta( $user_id, 'cometchat_pro_authtoken_' . $app_id, true );
-	if ( ! is_string( $auth_token ) || $auth_token === '' ) {
-		wp_send_json_error( array( 'message' => 'missing_auth_token' ), 500 );
-	}
-
-	wp_send_json_success(
-		array(
-			'uid'       => (string) $user_id,
-			'appId'     => $app_id,
-			'region'    => $region,
-			'authToken' => $auth_token,
-		)
-	);
-}
-add_action( 'wp_ajax_lw_cometchat_auth', 'lw_cometchat_auth' );
-add_action( 'wp_ajax_nopriv_lw_cometchat_auth', 'lw_cometchat_auth' );
-
 // Add plugin auto-update feature
 
-$KernlUpdater = Puc_v4_Factory::buildUpdateChecker(
-    'https://kernl.us/api/v1/updates/5ef230152980c745899ab634/',
-    __FILE__,
-    'cometchat-pro',
-    1
-);
+// $KernlUpdater = Puc_v4_Factory::buildUpdateChecker(
+//     'https://kernl.us/api/v1/updates/5ef230152980c745899ab634/',
+//     __FILE__,
+//     'cometchat-pro',
+//     1
+// );
 
 // Add CometChat to Footer
 

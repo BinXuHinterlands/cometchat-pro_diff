@@ -1,0 +1,2272 @@
+/* Bin css Start */
+.lw-forma-wrapper .lw-np-btn #LwprevBtn {
+    border-color: #fff;
+    background-color: #fff;
+    box-shadow: none;
+    color: #607D8B;
+    font-weight: 500;
+}
+
+.lw-forma-wrapper .lw_tabcontent .lw-form-group .birthday-block {
+    margin-top: 4px;
+}
+
+.lw-forma-wrapper .lw_tabcontent .lw-form-group .birthday-block .lw-col {
+    width: calc(33.333% - 3px);
+}
+
+@media (max-width: 1199px) {
+    .lw-forma-wrapper .lw_tabcontent .lw-form-group .birthday-block .lw-col {
+        width: 100%;
+    }
+}
+
+.lw-forma-wrapper .lw_tabcontent .lw-form-group .birthday-block .lw-col:nth-child(2) {
+    text-align: right;
+}
+
+.lw-forma-wrapper .lw_tabcontent .lw-form-group .birthday-block .lw-col:nth-child(3) {
+    text-align: right;
+}
+
+@media (max-width: 1199px) {
+    .lw-forma-wrapper .lw_tabcontent .lw-form-group .birthday-block .lw-col:nth-child(2) {
+        text-align: left;
+    }
+
+    .lw-forma-wrapper .lw_tabcontent .lw-form-group .birthday-block .lw-col:nth-child(3) {
+        text-align: left;
+    }
+}
+
+.lw-forma-wrapper .lw_tabcontent .lw-form-group .birthday-block label {
+    display: inline-block;
+    margin-right: 10px;
+    max-width: 40px;
+}
+
+.lw-forma-wrapper .lw_tabcontent .lw-form-group .birthday-block .birthday-error-all {
+    max-width: none;
+}
+
+.lw-forma-wrapper .lw_tabcontent .lw-form-group .lw_birthday {
+    max-width: calc(100% - 60px);
+}
+
+@media (max-width: 767px) {
+    .lw-forma-wrapper .lw_tabcontent .lw-form-group .lw_birthday {
+        display: inline-block;
+    }
+}
+
+@media (max-width: 1199px) {
+    .lw-forma-wrapper .lw_tabcontent .lw-form-group .birthday-block label {
+        width: 40px;
+        vertical-align: super;
+    }
+}
+
+@media (max-width: 767px) {
+    .lw-forma-wrapper .lw_tabcontent .lw-form-group .birthday-block label {
+        vertical-align: baseline;
+    }
+}
+
+.my-profile .livewire-member .bp-wrap {
+    margin-top: 20px;
+}
+
+body #buddypress p.warning,
+body.profile_page_bp-profile-edit.modal-open #TB_ajaxContent p.warning,
+body.users_page_bp-profile-edit.modal-open #TB_ajaxContent p.warning {
+    background-color: #FFDC00;
+    color: #192F7C;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+div.bp-avatar-status p.success,
+div.bp-cover-image-status p.success {
+    background-color: #C6E8F6;
+    color: #192F7C;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+#LwInvitationForm .lw-np-btn {
+    margin-bottom: 40px;
+}
+
+@media (min-width: 800px) {
+    body.page-id-2329 .entry-content .lw-wrapper {
+        height: auto;
+    }
+}
+
+.lw-forma-wrapper .lw-form .lw_tabcontent .lw-form-group .error {
+    margin-top: 8px;
+}
+
+.lw-registration-left .lw-livewire-content p a {
+    display: inline-block;
+}
+.lw-registration-left .lw-livewire-content a {
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+div.bp-avatar-status p.success.success,
+div.bp-cover-image-status p.success.success {
+    background-color: #C6E8F6;
+    color: #192F7C;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+body #buddypress p.warning.warning,
+body.profile_page_bp-profile-edit.modal-open #TB_ajaxContent p.warning.warning,
+body.users_page_bp-profile-edit.modal-open #TB_ajaxContent p.warning.warning {
+    background-color: #FFDC00;
+    color: #192F7C;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.lw-forma-wrapper .lw-form .lw_tabcontent .lw-form-group label.error {
+    margin-top: 8px !important;
+}
+
+#whats-new-form #whats-new-toolbar .post-elements-buttons-item {
+    margin-right: 20px;
+}
+
+i.bb-icon-camera:before {
+    content: url("data:image/svg+xml,%3Csvg id='Layer_1' data-name='Layer 1' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cdefs%3E%3Cstyle%3E.cls-1%7Bfill:%23fedf00;%7D.cls-2%7Bfill:%23fff;%7D%3C/style%3E%3C/defs%3E%3Cg%3E%3Cpath class='cls-1' d='m170.83,36.96h-24.33c-4.58,0-8.33-3.75-8.33-8.33v-2.83c0-9.17-7.5-12.67-16.67-12.67h-43.08c-9.17,0-16.67,3.42-16.67,12.67v2.83c0,4.58-3.75,8.33-8.33,8.33h-24.33c-13.83,0-25,11.17-25,25v108.25c0,9.17,7.5,16.67,16.67,16.67h158.33c9.17,0,16.67-7.5,16.67-16.67V61.96c0-13.83-11.17-25-25-25h.08Z'/%3E%3Cpath d='m121.5,13.13c9.17,0,16.67,3.42,16.67,12.67v2.83c0,4.58,3.75,8.33,8.33,8.33h24.33c13.83,0,25,11.17,25,25v108.25c0,9.17-7.5,16.67-16.67,16.67H20.83c-9.17,0-16.67-7.5-16.67-16.67V61.96c0-13.83,11.17-25,25-25h24.33c4.58,0,8.33-3.75,8.33-8.33v-2.83c0-9.17,7.5-12.67,16.67-12.67h43.08m0-4.17h-43.08c-13.08,0-20.83,6.25-20.83,16.83v2.83c0,2.33-1.83,4.17-4.17,4.17h-24.33c-16.08,0-29.17,13.08-29.17,29.17v108.25c0,11.5,9.33,20.83,20.83,20.83h158.33c11.5,0,20.83-9.33,20.83-20.83V61.96c0-16.08-13.08-29.17-29.17-29.17h-24.33c-2.33,0-4.17-1.83-4.17-4.17v-2.83c0-10.58-7.75-16.83-20.83-16.83h.08Z'/%3E%3C/g%3E%3Cg%3E%3Ccircle class='cls-2' cx='100' cy='107.37' r='40'/%3E%3Cpath d='m100,67.38c22.08,0,40,17.92,40,40s-17.92,40-40,40-40-17.92-40-40,17.92-40,40-40m0-4.17c-24.33,0-44.17,19.83-44.17,44.17s19.83,44.17,44.17,44.17,44.17-19.83,44.17-44.17-19.83-44.17-44.17-44.17h0Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+i.bb-icon-attach:before {
+    content: url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiAjNzFjNWU4OwogICAgICB9CiAgICA8L3N0eWxlPgogIDwvZGVmcz4KICA8cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Im03NC4yNywxOTkuOTFjLTE1LjY1LDAtMzEuNjctNi4zMy00My42LTE4LjI2LTIzLjg1LTIzLjg1LTIzLjg1LTYyLjY5LDAtODYuNTRMMTEzLjg2LDEyLjQ4YzE2LjQ5LTE2LjQ5LDQzLjMyLTE2LjQ5LDU5LjgsMCwxNi40OSwxNi40OSwxOC45MSw0NS44MywyLjQyLDYyLjMybC04My40Nyw4My40N2MtLjc1Ljc1LTEuNTgsMS40LTIuNTIsMS45Ni0xMC4zNCw4LjAxLTI2LjI3LDcuMDgtMzUuNTgtMi4zMy01LjEyLTUuMTItNy45Mi0xMS45Mi03LjkyLTE5LjFzMi43OS0xMy45Nyw3LjkyLTE5LjFsNTcuODUtNTcuNjZjNC41Ni00LjU2LDExLjkyLTQuNTYsMTYuNDksMCw0LjU2LDQuNTYsNC41NiwxMS45MiwwLDE2LjQ5bC01Ny44NSw1Ny42NmMtMS40OSwxLjQ5LTEuNDksMy44MiwwLDUuMzEsMS45NiwxLjk2LDMuNDUsMS45Niw1LjMxLDAsLjU2LS41NiwxLjEyLTEuMDIsMS43Ny0xLjRsODEuNi04MS43OWM3LjQ1LTcuNDUsNS4wMy0yMS45OC0yLjQyLTI5LjM0LTcuNDUtNy40NS0xOS40Ny03LjQ1LTI2LjkyLDBMNDcuMDcsMTExLjY5Yy0xNC43MiwxNC43Mi0xNC43MiwzOC43NSwwLDUzLjU2LDE0LjgxLDE0LjgxLDM5LjIyLDE1LjE4LDUzLjk0LjM3bDU4LjQxLTU4LjQxYzQuNTYtNC41NiwxMS45Mi00LjU2LDE2LjQ5LDBzNC41NiwxMS45MiwwLDE2LjQ5bC01OC40MSw1OC40MWMtMTEuOTIsMTEuOTItMjcuNTcsMTcuODktNDMuMzIsMTcuODlsLjA5LS4wOVoiLz4KICA8cGF0aCBkPSJtMTQzLjc2LDQuNzVjMTAuMDYsMCwxOS41NiwzLjkxLDI2LjY0LDEwLjk5LDE1LjQ2LDE1LjQ2LDE2LjU4LDQxLjU1LDIuNDIsNTUuNzFsLTgzLjQ3LDgzLjQ3cy0uOTMuODQtMS40OSwxLjEybC0uMjguMTktLjI4LjE5Yy0zLjczLDIuODktOC40OCw0LjQ3LTEzLjUxLDQuNDctNi4wNSwwLTExLjkyLTIuMzMtMTUuOTMtNi4zMy00LjE5LTQuMTktNi41Mi05Ljg3LTYuNTItMTUuODRzMi4zMy0xMS42NCw2LjUyLTE1Ljg0bDU3Ljg1LTU3Ljc2YzEuMy0xLjMsMy4wNy0yLjA1LDQuOTQtMi4wNXMzLjYzLjc1LDQuOTQsMi4wNWMxLjMsMS4zLDIuMDUsMy4wNywyLjA1LDQuOTRzLS43NSwzLjYzLTIuMDUsNC45NGwtNTcuODUsNTcuNjZjLTMuMjYsMy4yNi0zLjI2LDguNTcsMCwxMS45MiwxLjg2LDEuODYsMy44MiwyLjc5LDUuOTYsMi43OXM0LjEtLjkzLDUuOTYtMi43OWMuMjgtLjI4LjY1LS42NSwxLjAyLS44NGwuMzctLjI4LjI4LS4yOCw4MS43LTgxLjdjOS41OS05LjU5LDYuNjEtMjYuOTItMi40Mi0zNS45Ni00LjQ3LTQuNDctMTAuNDMtNi44OS0xNi43Ny02Ljg5cy0xMi4zLDIuNDItMTYuNzcsNi44OUw0My43MSwxMDguMzRjLTguMDEsOC4wMS0xMi4zOSwxOC43Mi0xMi4zOSwzMC4wOXM0LjQ3LDIyLjA4LDEyLjQ4LDMwLjA5YzguMSw4LjEsMTksMTIuNjcsMzAuNjUsMTIuNjdzMjEuOTgtNC4zOCwyOS45LTEyLjNsNTguNDEtNTguNDFjMS4zLTEuMywzLjA3LTIuMDUsNC45NC0yLjA1czMuNjMuNzUsNC45NCwyLjA1YzEuMywxLjMsMi4wNSwzLjA3LDIuMDUsNC45NHMtLjc1LDMuNjMtMi4wNSw0Ljk0bC01OC40MSw1OC40MWMtMTAuNjIsMTAuNjItMjQuODcsMTYuNDktMzkuOTYsMTYuNDlzLTI5LjYyLTYuMTUtNDAuMzQtMTYuODZjLTEwLjYyLTEwLjYyLTE2LjQ5LTI0Ljg3LTE2LjQ5LTM5Ljk2czUuODctMjkuMzQsMTYuNDktMzkuOTZMMTE3LjIxLDE1Ljc0YzcuMDgtNy4wOCwxNi41OC0xMC45OSwyNi42NC0xMC45OW0wLTQuNjZjLTEwLjgxLDAtMjEuNyw0LjEtMjkuOSwxMi4zOUwzMC41OCw5NS4yYy0yMy44NSwyMy44NS0yMy44NSw2Mi42OSwwLDg2LjU0LDExLjkyLDExLjkyLDI3Ljk1LDE4LjI2LDQzLjYsMTguMjZzMzEuMy01Ljk2LDQzLjMyLTE3Ljg5bDU4LjQxLTU4LjQxYzQuNTYtNC41Niw0LjU2LTExLjkyLDAtMTYuNDktMi4yNC0yLjI0LTUuMjItMy40NS04LjItMy40NXMtNS45NiwxLjEyLTguMiwzLjQ1bC01OC40MSw1OC40MWMtNy4yNyw3LjI3LTE2Ljk1LDEwLjktMjYuNjQsMTAuOXMtMTkuODQtMy44Mi0yNy4zOS0xMS4yN2MtMTQuODEtMTQuODEtMTQuODEtMzguODQsMC01My41NkwxMzAuMzUsMjguOTdjMy43My0zLjczLDguNTctNS41OSwxMy41MS01LjU5czkuNzgsMS44NiwxMy41MSw1LjU5YzcuNDUsNy40NSw5Ljg3LDIxLjk4LDIuNDIsMjkuMzRsLTgxLjc5LDgxLjdjLS42NS4zNy0xLjIxLjkzLTEuNzcsMS40LS45My45My0xLjc3LDEuNC0yLjcsMS40cy0xLjY4LS40Ny0yLjctMS40Yy0xLjQ5LTEuNDktMS40OS0zLjgyLDAtNS4zMWw1Ny44NS01Ny42NmM0LjU2LTQuNTYsNC41Ni0xMS45MiwwLTE2LjQ5LTIuMjQtMi4yNC01LjIyLTMuNDUtOC4yLTMuNDVzLTUuOTYsMS4xMi04LjIsMy40NWwtNTcuODUsNTcuNjZjLTUuMTIsNS4xMi03LjkyLDExLjkyLTcuOTIsMTkuMXMyLjc5LDEzLjk3LDcuOTIsMTkuMWM1LjEyLDUuMTIsMTIuMiw3LjczLDE5LjI4LDcuNzMsNS44NywwLDExLjY0LTEuNzcsMTYuMzktNS40LjkzLS41NiwxLjc3LTEuMTIsMi41Mi0xLjk2bDgzLjQ3LTgzLjQ3YzE2LjQ5LTE2LjQ5LDE0LjA3LTQ1LjgzLTIuNDItNjIuMzItOC4yOS04LjI5LTE5LjEtMTIuMzktMjkuOS0xMi4zOWgwbC4wOS4wOVoiLz4KPC9zdmc+");
+}
+
+.bb-template-v2 #whats-new-toolbar .active a.toolbar-button [class*=" bb-icon-"]:after {
+    width: 40px;
+    height: 40px;
+    top: calc(50% - 3px);
+}
+
+/* ticket - Community: alert icon colour is incorrect - start */
+.bp-feedback.help .bp-icon:before,
+.bp-feedback.info .bp-icon:before {
+    color: #192F7C;
+    font-size: 25px;
+}
+.bp-feedback.bp-feedback.bp-feedback.error .bp-icon:before {
+    content: "\f534";
+    font-size: 20px;
+    font-family: 'dashicons';
+}
+#item-header.single-headers .bp-feedback.bp-feedback.bp-feedback.error .bp-icon:before {
+    content: "\f534";
+    font-size: 25px;
+    font-family: 'dashicons';
+}
+#item-header.single-headers .bp-feedback.bp-feedback.success .bp-icon {
+    color: #192F7C !important;
+}
+#item-header.single-headers .bp-feedback.bp-feedback.bp-feedback.warning .bp-icon:before {
+    content: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" height="22" width="25" viewBox="70 0 412 512"><path d="M256 0a256 256 0 1 1 0 512A256 256 0 1 1 256 0zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z" fill="%23192F7C"/></svg>');
+    height: 22px;   
+}
+.bp-feedback.bp-feedback.bp-feedback.warning .bp-icon:before {
+    content: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" height="18" width="25" viewBox="70 0 412 512"><path d="M256 0a256 256 0 1 1 0 512A256 256 0 1 1 256 0zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z" fill="%23192F7C"/></svg>');
+    width: 25px;
+}
+.bp-feedback.success .bp-icon,
+.bp-feedback.success-notice .bp-icon,
+.bp-feedback.updated .bp-icon {
+    color: #192F7C;
+    font-family: bb-icons;
+    font-weight: 200;
+}
+
+.bp-feedback.success .bp-icon:before,
+.bp-feedback.success-notice .bp-icon:before,
+.bp-feedback.updated .bp-icon:before {
+    content: "\e876";
+}
+/* ticket - Community: alert icon colour is incorrect - end */
+
+
+/* ticket - Terms of Service and Privacy Policy - start */
+.terms-conditions-content a,
+.privacy-policy-content a {
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+.terms-conditions-content a:hover,
+.privacy-policy-content a:hover {
+    text-decoration: underline;
+}
+
+.terms-conditions-content > ul {
+    list-style: decimal;
+    counter-reset: item;
+}
+
+.terms-conditions-content ul.disc li {
+    padding-left: 0.5rem;
+}
+
+.terms-conditions-content ul.lower-roman {
+    list-style: lower-roman;
+}
+
+.terms-conditions-content ul.lower-roman li {
+    padding-left: 0.5rem;
+}
+
+.terms-conditions-content ul.no-disc {
+    list-style: none;
+}
+
+.terms-conditions-content ul.disc {
+    list-style: disc;
+}
+
+.terms-conditions-content > ul > li {
+    display: block;
+}
+
+.terms-conditions-content > ul > li > h3:before {
+    content: counter(item) ".";
+    counter-increment: item;
+    margin-right: 0.5em;
+}
+
+.terms-conditions-content > ul > li > ul {
+    list-style: disc;
+    counter-reset: subitem;
+}
+
+.terms-conditions-content > ul > li > ul > li > h4:before {
+    content: counter(item) "." counter(subitem);
+    counter-increment: subitem;
+    margin-right: 0.5em;
+}
+/* ticket - Terms of Service and Privacy Policy - end */
+
+/* ticket - Community: Red full stop page title device missing - start */
+.notifications-header h1.entry-title::after,
+.settings-header h1.entry-title::after,
+.my-profile.profile-edit .profile-header h1.entry-title::after,
+.my-profile.change-avatar .profile-header h1.entry-title::after,
+.my-profile.change-cover-image .profile-header h1.entry-title::after,
+.post-48 h1.entry-title::after,
+.post-1909 h1.entry-title::after,
+.bp_activity h1.entry-title::after {
+    content: '.';
+    font-size: 55px;
+    color: #ED1847;
+}
+/* ticket - Community: Red full stop page title device missing - end */
+
+/* ticket - Community: Active tab styling incorrect - start */
+.bb-template-v2 .main-navs.bp-navs > ul > li.current a,
+.bb-template-v2 .main-navs.bp-navs > ul > li.selected a,
+.bb-template-v2 #object-nav.bp-navs > ul >li.current a,
+.bb-template-v2 #object-nav.bp-navs > ul >li.selected a {
+    color: #DA103C;
+    font-weight: 700;
+}
+
+.bb-template-v2 .main-navs.bp-navs > ul > li.current a .bb-component-nav-item-point,
+.bb-template-v2 .main-navs.bp-navs > ul > li.selected a .bb-component-nav-item-point,
+.bb-template-v2 #object-nav.bp-navs > ul >li.current a .bb-single-nav-item-point,
+.bb-template-v2 #object-nav.bp-navs > ul >li.selected a .bb-single-nav-item-point {
+    border-bottom: 0;
+}
+
+.bb-template-v2 .main-navs.bp-navs > ul > li.current a .bb-component-nav-item-point:after,
+.bb-template-v2 .main-navs.bp-navs > ul > li.selected a .bb-component-nav-item-point:after,
+.bb-template-v2 #object-nav.bp-navs > ul > li.current a .bb-single-nav-item-point:after,
+.bb-template-v2 #object-nav.bp-navs > ul > li.selected a .bb-single-nav-item-point:after {
+    content: '';
+    display: block;
+    height: 4px;
+    background: url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNCA1Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiAjZWQxODQ3OwogICAgICB9CiAgICA8L3N0eWxlPgogIDwvZGVmcz4KICA8cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Im0xMS4xNSwxLjc0QzEwLjI1Ljk3LDkuMTIsMCw3LDBTMy43NS45NywyLjg1LDEuNzRjLS44Mi43LTEuNDcsMS4yNi0yLjg1LDEuMjZ2MmMyLjEyLDAsMy4yNS0uOTcsNC4xNS0xLjc0LjgyLS43LDEuNDctMS4yNiwyLjg1LTEuMjZzMi4wMy41NiwyLjg1LDEuMjZjLjkuNzgsMi4wMywxLjc0LDQuMTUsMS43NHYtMmMtMS4zOCwwLTIuMDMtLjU2LTIuODUtMS4yNloiLz4KPC9zdmc+");
+    margin-top: 2px;
+}
+
+.bb-template-v2 #object-nav.bp-navs > ul > li a,
+.bb-template-v2 .main-navs.bp-navs > ul > li a {
+    display: flex;
+    flex-direction: row;
+    align-items:baseline;
+}
+
+.lw-form-frame .lw-tab2 .lw_tablinks.active span {
+    color: #DA103C;
+    font-weight: 700;
+}
+    
+.lw-form-frame .lw-tab2 .lw_tablinks.active span::after {
+    content: '';
+    background: url("data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNCA1Ij4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLmNscy0xIHsKICAgICAgICBmaWxsOiAjZWQxODQ3OwogICAgICB9CiAgICA8L3N0eWxlPgogIDwvZGVmcz4KICA8cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Im0xMS4xNSwxLjc0QzEwLjI1Ljk3LDkuMTIsMCw3LDBTMy43NS45NywyLjg1LDEuNzRjLS44Mi43LTEuNDcsMS4yNi0yLjg1LDEuMjZ2MmMyLjEyLDAsMy4yNS0uOTcsNC4xNS0xLjc0LjgyLS43LDEuNDctMS4yNiwyLjg1LTEuMjZzMi4wMy41NiwyLjg1LDEuMjZjLjkuNzgsMi4wMywxLjc0LDQuMTUsMS43NHYtMmMtMS4zOCwwLTIuMDMtLjU2LTIuODUtMS4yNloiLz4KPC9zdmc+");
+    margin-top: 2px;
+    position: static;
+    display: block;
+    height: 4px;
+}
+/* ticket - Community: Active tab styling incorrect - end */
+
+/* ticket - Community: Inconsistent font used across newsfeed sidebar - start */
+.widget_bp_core_whos_online_widget .widget-title,
+#custom_html-4 .widget-title {
+    font-family: "Helvetica Neue",Helvetica,-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif;
+}
+/* ticket - Community: Inconsistent font used across newsfeed sidebar - end */
+
+/* ticket - Community: Whats On widget panel styling is incorrect - start */
+#custom_html-3.widget_custom_html {
+    background-color: #C6E8F6;
+    border-color: #C6E8F6;
+}
+
+#custom_html-3.widget_custom_html .widget-title {
+    font-size: 20px;
+    font-family: "Helvetica Neue",Helvetica,-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif;
+    font-weight: 700;
+    color: #192F7C;
+}
+
+#custom_html-3.widget_custom_html p {
+    font-family: "Helvetica Neue",Helvetica,-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif;
+    color: #1E2132;
+}
+/* ticket - Community: Whats On widget panel styling is incorrect - end */
+
+/* ticket - Users changing email from front - start */
+.bb-profile-grid .bb-bp-settings-content #settings-form #email {
+    background-color: rgb(238, 248, 252);
+    opacity: .75;
+    cursor: default;
+    pointer-events: none;
+}
+/* ticket - Users changing email from front - end */
+
+/* ticket - Community: Incorrect colour used on online status elements - start */
+.member-status.online {
+    background-color: #12A146;
+}
+.elementor-widget-wp-widget-bp_core_whos_online_widget .item-avatar a .member-status.online.online,
+.widget_bp_core_whos_online_widget .item-avatar a .member-status.online.online {
+    background-color: #12A146;
+}
+/* ticket - Community: Incorrect colour used on online status elements - end */
+
+/* ticket - Community: Incorrect colours used on create a post field media bar - start */
+#bp-nouveau-activity-form #whats-new-form #whats-new-toolbar {
+    background-color: #FFF;
+}
+
+#bp-nouveau-activity-form #whats-new-form:hover .whats-new-form-header {
+    background-color: #FFF;
+}
+
+#bp-nouveau-activity-form #whats-new-form .whats-new-scroll-view:hover .whats-new-form-header {
+    background-color: rgb(238, 248, 252);
+}
+/* ticket - Community: Incorrect colours used on create a post field media bar - end */
+
+/* ticket - Community: Change event date colour on sidebar widget - start */
+.tribe-events-widget .tribe-events-widget-events-list .tribe-common-h2 {
+    color: #192F7C;
+}
+/* ticket - Community: Change event date colour on sidebar widget - end */
+
+/* ticket - Community: Incorrect icon used for 24 hour access alert - start */
+.lw-welcome-wrapper .lw-welcome-notice {
+    display: flex;
+    flex: 0 0 64px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.lw-welcome-wrapper .lw-welcome-notice .lw-welcome-notice-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 64px;
+    padding: 0;
+}
+
+.lw-welcome-wrapper .lw-welcome-notice .lw-welcome-notice-icon span {
+    margin-top: 0;
+}
+
+.lw-welcome-wrapper .lw-welcome-notice .lw-welcome-notice-description {
+    flex: 0 0 calc(100% - 64px);
+}
+
+/* ticket - Community: 24 hour access alert appearance brakes on smaller screen sizes - start */
+
+.lw-welcome-wrapper .lw-welcome-notice .lw-welcome-notice-description span {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    color: #1E2132;
+}
+
+.lw-welcome-wrapper .lw-welcome-notice .lw-welcome-notice-description .description {
+    font-size: 14px;
+    line-height: 20px;
+    color: #1E2132;
+}
+
+/* ticket - Community: 24 hour access alert appearance brakes on smaller screen sizes - end */
+
+.lw-welcome-wrapper .lw-welcome-notice .lw-welcome-notice-icon>span {
+    font-size: 0;
+}
+
+.lw-welcome-wrapper .lw-welcome-notice .lw-welcome-notice-icon>span::before {
+    content: '';
+    width: 24px;
+    height: 24px;
+    position: relative;
+    display: inline-block;
+    top: 6px;
+    background: url(/wp-content/themes/buddyboss-theme-child/assets/images/Icons_Timer-fill.svg);
+    background-repeat: no-repeat;
+}
+/* ticket - Community: Incorrect icon used for 24 hour access alert - end */
+
+/* ticket - Edit Profile: Font style in "About Me" section is not aligned with the style used in other fields - start */
+#tinymce p {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+/* ticket - dit Profile: Font style in "About Me" section is not aligned with the style used in other fields - end */
+
+/* ticket - Community: Vert nav is missing it's background device missing start */
+aside.buddypanel.buddypanel--toggle-on .side-panel-inner:before {
+    content: '';
+    background: url("/wp-content/themes/buddyboss-theme-child/assets/images/bb-panel-vert-nav-device.svg");
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0px;
+    bottom: 0;
+    background-repeat: no-repeat;
+    z-index: 1;
+    background-position-y: 100%;
+}
+aside.buddypanel.buddypanel--toggle-on .side-panel-menu-container {
+    position: relative;
+    z-index: 2;
+}
+aside.buddypanel.buddypanel--toggle-on .side-panel-menu li >a {
+    background-color: transparent;
+}
+/* ticket - Community: Vert nav is missing it's background device missing - end */
+
+/* ticket - Community: Assets missing from first sign in welcome components start */
+#welcomeframe .lw-width50 .lw-title-inner {
+    position: relative;
+    overflow: hidden;
+}
+
+#welcomeframe .lw-width50 .lw-title-inner::before {
+    content: '';
+    width: 100px;
+    height: 100px;
+    background: url("/wp-content/themes/buddyboss-theme-child/assets/images/lwtv-livestream-banner-left-alt@2x.webp");
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    left: -15px;
+    top: 15px;
+}
+
+@media (max-width: 767px) {
+    #welcomeframe .lw-width50 .lw-title-inner::before {
+        width: 70px;
+        height: 70px;
+    }
+}
+
+#welcomeframe .lw-width50 .lw-title-inner::after {
+    content: '';
+    width: 70px;
+    height: 70px;
+    background: url("/wp-content/themes/buddyboss-theme-child/assets/images/welcome-experience-right.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+@media (max-width: 767px) {
+    #welcomeframe .lw-width50 .lw-title-inner::after {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+#welcomeframe .lw-width50 .lw-title-inner .lw-title::after {
+    content: '';
+    position: absolute;
+    bottom: 10px;
+    width: 20px;
+    height: 20px;
+    margin-left: 4px;
+    background: url("/wp-content/themes/buddyboss-theme-child/assets/images/welcome-experience-exclamation-point.svg");
+    background-repeat: no-repeat;
+}
+
+#welcomeframe .lw-width50 .lw-title-inner h1.lw-title {
+    position: relative;
+    z-index: 1;
+}
+/* ticket - Community: Assets missing from first sign in welcome components end */
+
+/* ticket - Mobile: Accessibility tools not appearing on mobile start */
+.activity-list .activity-comments .acomment-content {
+    font-size: 14px;
+}
+/* ticket - Mobile: Accessibility tools not appearing on mobile end */
+
+/* ticket - Accessibility plugin element should appear on left screen edge start */
+.a11y-toolbar {
+    left: auto !important;
+    right: 0;
+}
+.a11y-toolbar ul li button {
+    padding: 14px 5px;
+}
+
+.a11y-toolbar ul li button .aticon {
+    font-size: 18px !important;
+}
+
+@media (max-width: 799px) {
+    .a11y-toolbar {
+        top: 90px !important;
+        z-index: 99 !important;
+    }
+}
+/* ticket - Accessibility plugin element should appear on left screen edge end */
+
+/* ticket - Register page layout should match login start */
+#LwRegistrationForm {
+    float: none;
+}
+
+body.page-id-2991 .entry-content .lw-wrapper {
+    height: auto;
+}
+
+body.page-id-2991 .entry-content .lw-wrapper .lw-width50.lw-white-bg {
+    overflow-y: auto;
+    height: 100vh;
+}
+
+@media (max-width: 799px) {
+    body.page-id-2991 .entry-content .lw-wrapper .lw-width50.lw-white-bg {
+        height: auto;
+    }
+}
+/* ticket - Register page layout should match login end */
+
+/* ticket - Profile visibility: Missing "?" in the question start */
+.field_what-is-your-health-conditions legend:after {
+    content: "?";
+    margin-left: -4px;
+}
+
+.field_what-is-your-health-conditions .label:after {
+    content: "?";
+}
+
+.field_do-you-identify-with-any-cultural-groups-you-would-like-to-share legend:after {
+    content: "?";
+    margin-left: -4px;
+}
+
+.field_do-you-identify-with-any-cultural-groups-you-would-like-to-share .label:after {
+    content: "?";
+}
+/* ticket - Profile visibility: Missing "?" in the question end */
+
+/* ticket - Profile: View photo - emoticon modal exceeded in the screen start */
+@media screen and (max-width: 520px) {
+    .activity-comments .ac-reply-toolbar .post-emoji[data-nth-child="3"] .emojionearea-picker {
+        margin-left: 0;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .activity-comments .ac-reply-toolbar .post-emoji[data-nth-child="3"] .emojionearea-picker {
+        margin-left: -35px;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .activity-comments .ac-reply-toolbar .post-emoji[data-nth-child="3"] .emojionearea-picker.emojionearea-picker-position-bottom .emojionearea-wrapper:after {
+        left: 118px;
+    }
+}
+
+/* ticket - Profile: View photo - emoticon modal exceeded in the screen end */
+@media screen and (max-width: 580px) {
+    .bp-profile-content .profile .checkbox-options .bp-checkbox-wrap {
+        width: 100%;
+    }
+}
+/* ticket - Profile: Details are displayed compressed in the left start */
+@media screen and (max-width: 800px) {
+    #buddypress .bb-profile-grid table.profile-fields tr td.label {
+        width: 50%;
+    }  
+    #buddypress .bb-profile-grid table.profile-fields tr td.data {
+        width: 50%;
+    }  
+    #buddypress .bb-profile-grid div.bp-profile-content table.profile-fields tr td.data {
+        padding-left: 12px;
+    } 
+}
+/* ticket - Profile: Details are displayed compressed in the left end */
+
+/* ticket - Send Invites: Message is beyond the div of the widget start */
+@media screen and (max-width: 600px) {
+    #buddypress .bb-profile-grid #item-body .bb-bp-invites-content {
+        padding: 30px 16px;
+    }
+}
+/* ticket - Send Invites: Message is beyond the div of the widget end */
+
+/* ticket - Registration: New Rego Banner start */
+.lw-registration-left .lw-livewire-logo {
+    width: 55%;
+}
+
+.lw-registration-left .lw-livewire-content p.welcome {
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.lw-registration-left .lw-livewire-content p.welcome .dot {
+    color: #ED1847;
+}
+
+.lw-registration-left .lw-livewire-content p {
+    margin-top: 4px;
+}
+/* ticket - Registration: New Rego Banner end */
+
+/* ticket - Public user Rego form helper text blocked by image start */
+@media (min-width: 991px) {
+    .lw_tabcontent .lw-tooltip .lw-tooltiptext {
+        left: -80px;
+    }
+}
+/* ticket - Public user Rego form helper text blocked by image end */
+
+/* ticket - Registration: Terms of Service and Privacy Policy contents are still missing start */
+.bb-footer .footer-bottom-left .copyright a {
+    font-size: 12px;
+    text-decoration: underline;
+    color: #474747;
+}
+
+.bb-footer .footer-bottom-left .copyright a:after {
+    content: "|";
+    margin-left: 6px;
+    margin-right: 6px;
+    color: #D6D9DD;
+}
+
+.bb-footer .footer-bottom-left .copyright a:last-child {
+    margin-right: 6px;
+}
+
+.bb-footer .footer-bottom-left .copyright a:last-child:after {
+    display: none;
+}
+/* ticket - Registration: Terms of Service and Privacy Policy contents are still missing end */
+
+/* ticket - Username display for profile page on mobile start */
+#item-header-content .user-displayname {
+    word-break: break-word;
+}
+/* ticket - Username display for profile page on mobile end */
+
+/* Safety Polic Start */
+.safety-policy-content a {
+    text-decoration: underline;
+    font-weight: 500;
+}
+.safety-policy-content a:hover {
+    text-decoration: underline;
+}
+/* Safety Polic End */
+
+/* Faq Start */
+.faq-content {
+    max-width: 800px;
+}
+.faq-content h1 {
+    margin-bottom: 50px;
+}
+.faq-content a {
+    text-decoration: underline;
+    font-weight: 500;
+}
+.faq-content a:hover {
+    text-decoration: underline;
+}
+.faq-content h2,
+.faq-content p {
+    margin-bottom: 15px;
+}
+.faq-content h2 {
+    position: relative;
+    margin-bottom: 25px;
+    cursor: pointer;
+    padding-right: 20px;
+}
+.faq-content h2 .icon-angle-down {
+    content: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgNTEyIj48cGF0aCBkPSJNMTE5LjUgMzI2LjlMMy41IDIwOS4xYy00LjctNC43LTQuNy0xMi4zIDAtMTdsNy4xLTcuMWM0LjctNC43IDEyLjMtNC43IDE3IDBMMTI4IDI4Ny4zbDEwMC40LTEwMi4yYzQuNy00LjcgMTIuMy00LjcgMTcgMGw3LjEgNy4xYzQuNyA0LjcgNC43IDEyLjMgMCAxN0wxMzYuNSAzMjdjLTQuNyA0LjYtMTIuMyA0LjYtMTctLjF6Ii8+PC9zdmc+CjwhLS0KRm9udCBBd2Vzb21lIFBybyA1LjIuMCBieSBAZm9udGF3ZXNvbWUgLSBodHRwczovL2ZvbnRhd2Vzb21lLmNvbQpMaWNlbnNlIC0gaHR0cHM6Ly9mb250YXdlc29tZS5jb20vbGljZW5zZSAoQ29tbWVyY2lhbCBMaWNlbnNlKQotLT4=");
+    width: 15px;
+    position: absolute;
+    top: calc(50% - 15px);
+    right: 0;
+}
+.faq-content h2 .icon-angle-down.active {
+    transform: rotate(180deg);
+}
+
+.faq-content ul {
+    margin: 0;
+}
+.faq-content li {
+    padding-top: 25px;
+    padding-bottom: 10px;
+    list-style: none;
+    border-bottom: 2px solid #d5d8dc;
+}
+.faq-content li:first-child {
+    border-top: 2px solid #d5d8dc;
+}
+.faq-content .accordion-content {
+    display: none;
+}
+.faq-content .accordion-content {
+    display: none;
+}
+/* Faq End */
+
+.livewire-member .users-header #item-header-content .member-header-actions-wrap {
+    display: none;
+}
+/* ticket - Cover photo repositioning Start */
+@media (min-width: 991px) {
+    #buddypress #header-cover-image.cover-small {
+        height: 300px;
+    }
+}
+/* ticket - Cover photo repositioning End */
+
+/* ticket - First login experience on moble Start */
+.lw-width50-wrapper .lw-welcome-linkbox p {
+    display: inline;
+}
+@media (max-width: 767px) {
+    .lw-welcome-wrapper .lw-welcome-inner {
+        float: none;
+    }
+    .lw-welcome-wrapper .lw-welcome-inner .lw-width50:nth-child(2) {
+        overflow-x: auto;
+    }
+    .lw-welcome-wrapper .lw-welcome-inner .lw-width50:nth-child(2) .lw-width50-wrapper {
+        display: flex;
+        flex-direction: row;
+        width: fit-content;
+        gap: 10px;
+        padding-top: 15px;
+    }
+    .lw-welcome-wrapper .lw-welcome-inner .lw-width50:nth-child(2) .lw-width50-wrapper .lw-welcome-linkbox {
+        width: 260px;
+    }
+}
+/* ticket - First login experience on moble End */
+
+/* ticket - Sign-up page header and footer design issue Start */
+@media (max-width: 1068px) {
+    #LwRegistrationForm .lw-tab2 .lw_tablinks.active {
+        display: inline-block;
+    }
+}
+
+.register-page.lw-wrapper .lw-width50.lw-white-bg {
+    overflow-y: auto;
+    align-items: baseline;
+    background-color: #F8F9FB;
+}
+.register-page.lw-wrapper .lw-width50.lw-white-bg .lw-form-frame-inner {
+    background-color: #F8F9FB;
+}
+.register-page.lw-wrapper .lw-width50.lw-white-bg .lw-form-frame-inner h2 {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color: #1E2132;
+}
+#LwRegistrationForm {
+    background-color: #F8F9FB;
+}
+    
+#LwRegistrationForm::before,
+#LwRegistrationForm::after {
+    content: "";
+    display: table;
+}
+#LwRegistrationForm::after {
+  clear: both;
+}
+@media (max-width: 480px) {
+    .register-page.lw-wrapper .lw-registration-left .lw-circle {
+        padding-bottom: 30px;
+    }
+}
+/* ticket - Sign-up page header and footer design issue End */
+
+/* About Us Page Start */
+.about-content p {
+    margin-bottom: 16px;
+    max-width: 420px;
+    color: #474747;
+}
+
+.about-us-page aside.buddypanel,
+.about-us-page header.site-header {
+    display: none;
+}
+
+
+@media screen and (min-width: 800px) {
+    .about-us-page #page.site {
+        margin-left: 0;
+    }
+}
+
+.about-content h2 {
+    max-width: 380px;
+    font-size: 45px;
+    line-height: 60px;
+    font-weight: 900;
+    color: #192F7C;
+}
+
+@media screen and (max-width: 767px) {
+    .about-content h2 {
+        font-size: 30px;
+        line-height: 45px;
+    }
+}
+
+.about-content .oval {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    max-width: 400px;
+    text-align: center;
+    height: 72px;
+    padding-left: 24px;
+    padding-right: 24px;
+    background-color: #e2f3fa;
+    border-radius: 43px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.about-content .oval .moon {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border-radius: 40%;
+    box-shadow: -10px 15px 0px #e2f3fa;
+    background-color: transparent;
+    transform: rotate(230deg);
+    top: 33px;
+    left: 18px;
+}
+
+.about-content .oval span {
+    font-weight: 700;
+    z-index: 2;
+}
+
+.about-content a {
+    font-weight: 700;
+    color: #213DA1;
+}
+
+.about-content .about-strap-1 p {
+    max-width: 800px;
+}
+
+.about-strap-2-wrapper::before,
+.about-strap-3-wrapper::before,
+.about-strap-5-wrapper::before,
+.about-strap-2-wrapper::after,
+.about-strap-3-wrapper::after,
+.about-strap-5-wrapper::after,
+.about-strap-6-wrapper::after {
+  content: "";
+  display: table;
+}
+
+.about-strap-2-wrapper::after,
+.about-strap-3-wrapper::after,
+.about-strap-5-wrapper::after,
+.about-strap-6-wrapper::after {
+  clear: both;
+}
+
+.about-strap-2-wrapper,
+.about-strap-3-wrapper,
+.about-strap-5-wrapper {
+    margin-left: -16px;
+    margin-right: -16px;
+}
+
+.about-content .about-strap-2 {
+    margin-top: 80px;
+}
+
+@media screen and (max-width: 767px) {
+    .about-content .about-strap-2 {
+        margin-top: 40px;
+    }
+}
+
+.about-strap-2>a {
+    display: block;
+    padding: 8px 12px;
+    max-width: 400px;
+    text-align: center;
+    background-color: #FFDC00;
+    border-radius: 4px;
+    margin: auto;
+    color: #192F7C;
+}
+
+@media screen and (max-width: 500px) {
+    .about-strap-2>a {
+        max-width: none;
+    }
+}
+
+.about-content .about-strap-2-left,
+.about-content .about-strap-3-left,
+.about-content .about-strap-5-left,
+.about-content .about-strap-2-right,
+.about-content .about-strap-3-right,
+.about-content .about-strap-5-right {
+    width: 50%;
+    float: left;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+@media screen and (max-width: 767px) {
+    .about-content .about-strap-2-left,
+    .about-content .about-strap-3-left,
+    .about-content .about-strap-5-left,
+    .about-content .about-strap-2-right,
+    .about-content .about-strap-3-right,
+    .about-content .about-strap-5-right {
+        width: 100%;
+        float: none;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+    .about-content .about-strap-2-right,
+    .about-content .about-strap-3-right,
+    .about-content .about-strap-5-right {
+        margin-top: 30px;
+    }
+}
+
+.about-content .about-strap-2-right a.blue,
+.about-content .about-strap-3-right a.blue  {
+    display: block;
+    margin-bottom: 16px;
+    pointer-events: none;
+    max-width: 430px;
+}
+.about-content .about-strap-3-right {
+    p a {
+        display: inline;
+    }
+}
+
+.about-content .about-strap-2-left h2 {
+    margin-bottom: 50px;
+}
+
+.about-content .about-strap-2-left .image,
+.about-content .about-strap-3-left .image,
+.about-content .about-strap-5-right .image {
+    width: 100%;
+    height: 380px;
+    border-radius: 16px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+} 
+
+
+
+.about-content .about-strap-3 {
+    margin-top: 80px;
+}
+
+.about-strap-4 {
+    margin-top: 80px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    background-color: rgba(198,232,246, 0.5);
+    border-radius: 16px;
+}
+
+@media screen and (max-width: 767px) {
+    .about-strap-4 {
+        margin-top: 40px;
+    }
+}
+
+.about-strap-4 h3 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.about-strap-4 .wrapper {
+    max-width: 1000px;
+    padding-left: 16px;
+    padding-right: 16px;
+    margin: auto;
+    color: #192F7C;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.about-strap-4 .wrapper h3 {
+    font-style: italic;
+}
+
+.about-strap-5 {
+    margin-top: 80px;
+}
+
+@media screen and (max-width: 767px) {
+    .about-strap-5 {
+        margin-top: 40px;
+    }
+}
+
+.about-strap-5 .about-strap-5-left a.read-more {
+    display: inline-block;
+    width: 117px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    background-color: #FFDC00;
+    color: #192F7C;
+}
+
+@media screen and (max-width: 500px) {
+    .about-strap-5 .about-strap-5-left a.read-more {
+        width: 100%;
+    }
+}
+
+.about-strap-6 {
+    margin-top: 80px;
+    padding-top: 50px;
+    padding-bottom: 30px;
+    background-color: #E9EBF2;
+    border-radius: 16px;
+}
+
+@media screen and (max-width: 767px) {
+    .about-strap-6 {
+        margin-top: 40px;
+    }
+}
+
+.about-strap-6 h2 {
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.about-strap-6 .about-strap-6-wrapper {
+    max-width: 1000px;
+    margin: auto;
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.about-strap-6 .about-strap-6-left,
+.about-strap-6 .about-strap-6-right {
+    width: 50%;
+    float: left;
+}
+
+.about-strap-6 .about-strap-6-left {
+    padding-right: 8px;
+}
+.about-strap-6 .about-strap-6-right {
+    padding-left: 8px;
+}
+
+@media screen and (max-width: 767px) {
+    .about-strap-6 .about-strap-6-left,
+    .about-strap-6 .about-strap-6-right {
+        width: 100%;
+        float: none;
+    }
+    .about-strap-6 .about-strap-6-right {
+        margin-top: 60px;
+    }
+}
+
+.about-strap-6 h3 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #474747;
+}
+
+.about-strap-6 h4 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #474747;
+}
+
+.about-strap-6 h4 .phone,
+.about-strap-6 h4 .email {
+    display: inline-block;
+    width: 16px;
+    height: 16px;    
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-right: 8px;
+    position: relative;
+    top: 3px;
+}
+
+.about-strap-6 h4 .phone {
+    background-image: url("/wp-content/themes/buddyboss-theme-child/assets/images/phone.svg");
+    transform:rotate(90deg);
+}
+
+.about-strap-6 h4 .email {
+    background-image: url("/wp-content/themes/buddyboss-theme-child/assets/images/envelope.svg");
+}
+
+.about-strap-6 a {
+    display: inline;
+    font-size: 16px;
+    color: #213DA1;
+    word-break: break-all;
+}
+
+.about-strap-6 p {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.about-strap-7 {
+    margin-top: 80px;
+    margin-bottom: 40px;
+}
+
+@media screen and (max-width: 767px) {
+    .about-strap-7 {
+        margin-top: 40px;
+    }
+}
+
+.about-strap-7 h2 {
+    font-size: 32px;
+    font-weight: 900;
+    text-align: center;
+    max-width: none;
+}
+
+@media screen and (max-width: 767px) {
+    .about-strap-7 h2 {
+        font-size: 25px;
+    }
+}
+
+.about-strap-7 p {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-strap-7 .logos {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.about-strap-7 .logos img {
+    width: 100px;
+    height: 100px;
+}
+.about-strap-1,
+.about-strap-2,
+.about-strap-3,
+.about-strap-5 {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+/* About Us Page End */
+
+/* Page Title Start */
+article.page > header.entry-header {
+    display: none;
+}
+/* Page Title End */
+
+/* Contact Us Start */
+.contact-us-content {
+    margin-top: 30px;
+    padding-top: 50px;
+    padding-bottom: 30px;
+    background-color: #E9EBF2;
+    border-radius: 16px;
+    font-size: 32px;
+    font-weight: 900;
+}
+
+.contact-us-content h2 {
+    font-size: 32px;
+    line-height: 60px;
+    font-weight: 900;
+}
+@media screen and (max-width: 767px) {
+    .contact-us-content {
+        margin-top: 40px;
+    }
+}
+.contact-us-content .contact-us-wrapper {
+    max-width: 1000px;
+    margin: auto;
+    padding-left: 32px;
+    padding-right: 32px;
+}
+.contact-us-content .contact-us-wrapper::before,
+.contact-us-content .contact-us-wrapper::after {
+    content: "";
+    display: table;
+}
+.contact-us-content .contact-us-wrapper::after {
+    clear: both;
+}
+.contact-us-content .contact-us-left {
+    padding-right: 8px;
+}
+.contact-us-content .contact-us-right {
+    padding-left: 8px;
+}
+.contact-us-content .contact-us-left,
+.contact-us-content .contact-us-right {
+    width: 50%;
+    float: left;
+}
+
+@media screen and (max-width: 767px) {
+    .contact-us-content .contact-us-left,
+    .contact-us-content .contact-us-right {
+        width: 100%;
+        float: none;
+    }
+    .contact-us-content .contact-us-left {
+        padding-right: 0;
+    }
+    .contact-us-content .contact-us-right {
+        margin-top: 60px;
+        padding-left: 0;
+    }
+}
+
+.contact-us-content h3 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #474747;
+}
+
+.contact-us-content h4 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #474747;
+}
+
+.contact-us-content h4 .phone,
+.contact-us-content h4 .email {
+    display: inline-block;
+    width: 16px;
+    height: 16px;    
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-right: 8px;
+    position: relative;
+    top: 3px;
+}
+
+.contact-us-content h4 .phone {
+    background-image: url("/wp-content/themes/buddyboss-theme-child/assets/images/phone.svg");
+    transform:rotate(90deg);
+    top: 2px;
+}
+
+.contact-us-content h4 .email {
+    background-image: url("/wp-content/themes/buddyboss-theme-child/assets/images/envelope.svg");
+}
+
+.contact-us-content a {
+    margin-left: 4px;
+    font-size: 16px;
+    color: #213DA1;
+    word-break: break-all;
+}
+
+.contact-us-content p {
+    font-size: 16px;
+    font-weight: 400;
+}
+/* Contact Us End */
+
+/* Profile Badges Start */
+/* .bp_members #gamipress-achievements-list #gamipress-achievements-container {
+    display: flex;
+    flex-flow: wrap row;
+    gap: 16px;
+}
+
+.bp_members #gamipress-achievements-list #gamipress-achievements-container .gamipress-achievement {
+    width: calc(33.333% - 26px);
+    display: flex;
+    flex-flow: wrap row;
+    justify-content: flex-start;
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+}
+
+@media screen and (max-width: 600px) {
+    .bp_members #gamipress-achievements-list #gamipress-achievements-container .gamipress-achievement {
+        width: calc(50% - 26px);
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .bp_members #gamipress-achievements-list #gamipress-achievements-container .gamipress-achievement {
+        width: 100%;
+    }
+}
+
+*/
+
+.bp_members #gamipress-achievements-list #gamipress-achievements-container.gamipress-columns-1 {
+    width: 100%;
+}
+
+.custom-gamipress-achievements-list-badges,
+.custom-gamipress-achievements-list-quest,
+.custom-gamipress-achievements-list-badges .gamipress-achievement.hidden,
+.custom-gamipress-achievements-list-quest .gamipress-achievement.hidden,
+.bb-profile-grid .item-body-inner >.gamipress-achievements-list .gamipress-achievement-attached {
+    display: none;
+}
+
+.bb-profile-grid .item-body-inner .custom-gamipress-achievements-list-badges,
+.bb-profile-grid .item-body-inner .custom-gamipress-achievements-list-quest {
+    display: block;
+}
+
+.custom-gamipress-achievements-list-badges #gamipress-achievements-list #gamipress-achievements-container .gamipress-achievement,
+.custom-gamipress-achievements-list-quest #gamipress-achievements-list #gamipress-achievements-container .gamipress-achievement {
+    opacity: .6;
+    background-color: rgb(238, 248, 252);
+}
+
+
+.custom-gamipress-achievements-list-badges .gamipress-achievement .gamipress-achievement-image,
+.custom-gamipress-achievements-list-quest .gamipress-achievement .gamipress-achievement-image {
+    text-align: center;
+}
+
+.bb-profile-grid .item-body-inner >.gamipress-achievements-list .gamipress-achievement-excerpt p,
+.custom-gamipress-achievements-list-badges .gamipress-achievement-excerpt p,
+.custom-gamipress-achievements-list-quest .gamipress-achievement-excerpt p {
+    margin-bottom: 0;
+}
+
+.bb-profile-grid .item-body-inner >.gamipress-achievements-list .gamipress-achievement-description,
+.custom-gamipress-achievements-list-badges .gamipress-achievement-description,
+.custom-gamipress-achievements-list-quest .gamipress-achievement-description {
+    justify-content: center;
+}
+/* Profile Badges End */
+
+/* Swith User Terms Conditions Start */
+#lw-warning-new-tnc {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    z-index: 2147483001;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color: #192f7c;
+    color: #FFF;
+    padding: 20px;
+    gap: 30px;
+}
+
+@media (max-width: 1000px) {
+    #lw-warning-new-tnc {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 800px) {
+    #lw-warning-new-tnc {
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+}
+
+@media (max-width: 625px) {
+    #lw-warning-new-tnc {
+        width: 100%;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    #lw-warning-new-tnc a.button {
+        width: 100%;
+    }
+}
+
+#lw-warning-new-tnc p {
+    margin-bottom: 0;
+}
+
+#lw-warning-new-tnc a.button {
+    height: 42px;
+    line-height: 42px;
+    padding-top: 0;
+    padding-bottom: 0;
+    border: 0;
+    min-width: 180px;
+}
+/* Swith User Terms Conditions End */
+
+/* Profile field help text Start */
+#profile-edit-form .profil-tooltip {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    position: relative;
+    display: inline-block;
+    background-color: #ccc;
+    padding: 2px 4px;
+    border-radius: 50%;
+    color: #fff;
+    line-height: 0.8;
+    font-size: 14px;
+    font-weight: normal;
+    margin-left: 5px;
+    text-align: center;
+}
+
+#profile-edit-form .profil-tooltiptext {
+    visibility: hidden;
+    width: 300px;
+    background-color: #595999;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 8px;
+    position: absolute;
+    left: 0;
+    z-index: 1;
+    line-height: 1.2;
+    font-size: 12px;
+    font-weight: bold;
+    max-width: 400px;
+    top: 20px;
+}
+
+#profile-edit-form .profil-tooltip:hover .profil-tooltiptext {
+    visibility: visible;
+}
+
+@media (min-width: 1200px) {
+    #profile-edit-form .profil-tooltiptext {
+        max-width: 300px;
+        left: -300px;
+    }
+}
+
+@media (min-width: 991px) {
+    #profile-edit-form .profil-tooltiptext {
+        left: -80px;
+    }
+}
+
+@media (max-width: 550px) {
+    #profile-edit-form .profil-tooltiptext {
+        left: -150px;
+        max-width: 250px;
+    }
+}
+
+#profile-edit-form .field_username fieldset {
+    position: relative;
+
+}
+
+#profile-edit-form .field_username .profil-tooltip {
+    position: absolute;
+    top: -28px;
+    left: 130px;
+}
+
+.my-profile #item-header-cover-image.has_badges .items-badges {
+    display: none;
+}
+
+#item-header-cover-image .items-badges a {
+    color: rgb(33, 61, 161);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+#item-header-cover-image .group-actions-absolute .bb_more_options {
+    display: none;
+}
+/* Profile field help text End */
+
+/* ticket - Email locking in Known to Starlight and Known to Wishgranting registration - Start */
+#LwRegistrationForm input.email[readonly] {
+    background-color: rgb(238, 238, 238);
+    opacity: .75;
+    pointer-events: none;
+}
+/* ticket - Email locking in Known to Starlight and Known to Wishgranting registration - End */
+
+/* ticket - Registration: Call out for design and dev needed for rego invite link expired link page Start */
+body.register-link-invalid header,
+body.register-link-invalid footer {
+    display: block !important;
+}
+
+@media screen and (min-width: 800px) {
+    body.register-link-invalid aside {
+        display: block !important;
+    }
+}
+
+body.register-link-invalid aside> header {
+    display: flex !important;
+}
+
+@media screen and (min-width: 800px) {
+    body.register-link-invalid #page.site {
+        margin-left: 230px !important;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    body.register-link-invalid #page.site .site-header-container {
+        display: none;
+    }
+}
+
+body.register-link-invalid #main article > .entry-header  {
+    margin-top: 100px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-bottom: 25px;
+}
+
+@media screen and (max-width: 800px) {
+    body.register-link-invalid #main article > .entry-header  {
+        padding-left: 20px;
+        padding-right: 20px;
+    } 
+}
+
+body.register-link-invalid .lw_not_access {
+    padding-left: 50px;
+    padding-right: 50px;
+
+}
+
+body.register-link-invalid .lw_not_access a {
+    display: inline-block;
+    margin-top: 30px;
+}
+
+@media screen and (max-width: 800px) {
+    body.register-link-invalid .lw_not_access {
+        padding: 0 20px;
+    
+    }
+}
+/* ticket - Registration: Call out for design and dev needed for rego invite link expired link page End */
+
+/* LW Copy Tasks Start */
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .posts.current a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .pages.current a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-badges.current a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-quest.current a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_event_series.current a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_events.current a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .activity_comment.current a  {
+    top: 4px;
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .posts a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .pages a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-badges a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-quest a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_event_series a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_events a,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .activity_comment a {
+    font-size: 0;
+    position: relative;
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .posts a {
+    min-width: 186px;
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .pages a {
+    min-width: 191px;
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-badges a {
+    min-width: 185px;
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-quest a {
+    min-width: 185px;
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_event_series a {
+    min-width: 185px;
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_events a {
+    min-width: 185px;
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .activity_comment a {
+    min-width: 215px;
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .posts a:after,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .pages a:after,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-badges a:after,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-quest a:after,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_event_series a:after,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_events a:after,
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .activity_comment a:after {
+    display: block;
+    font-size: 14px;
+    width: auto;
+    height: auto;
+    background: transparent;
+    position: absolute;
+    left: 50px;
+    top: auto;
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .posts a:after {
+    content: 'Stuff To Know';
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .pages a:after {
+    content: 'Other LW Stuff';
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-badges a:after {
+    content: 'More Badges';
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-quest a:after {
+    content: 'Badges';
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_event_series a:after {
+    content: 'Regular Events';
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_events a:after {
+    content: 'Special Events';
+}
+
+.bp-search-page .bp-search-results-wrapper .search_filters .search-nav .activity_comment a:after {
+    content: 'Tagged comments'; 
+}
+
+@media screen and (max-width: 900px) {
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .posts a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .pages a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-badges a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-quest a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_event_series a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_events a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .activity_comment a .count {
+        position: absolute;
+        right: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .posts a {
+        min-width: 154px;
+    }
+
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .pages a {
+        min-width: 160px;
+    }
+
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-badges a {
+        min-width: 155px;
+    }
+
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-quest a {
+        min-width: 155px;
+    }
+
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_event_series a {
+        min-width: 155px;
+    }
+
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_events a {
+        min-width: 155px;
+    }
+
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .activity_comment a {
+        min-width: 185px;
+    }
+
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .posts a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .pages a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-badges a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-quest a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_event_series a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_events a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .activity_comment a:after {
+        top: calc(50% - 4px);
+        left: 20px;
+    }
+
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .posts.current a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .pages.current a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-badges.current a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-quest.current a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_event_series.current a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_events.current a:after,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .activity_comment.current a:after {
+        top: calc(50% - 8px);
+    }
+
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .posts a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .pages a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-badges a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-quest a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_event_series a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_events a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .activity_comment a .count {
+        top: calc(50% - 7px);
+    }
+
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .posts.current a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .pages.current a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-badges.current a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-quest.current a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_event_series.current a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .cpt-tribe_events.current a .count,
+    .bp-search-page .bp-search-results-wrapper .search_filters .search-nav .activity_comment.current a .count {
+        top: calc(50% - 11px);
+    }
+}
+
+.search_results .results-group-posts .results-group-title span,
+.search_results .results-group-pages .results-group-title span,
+.search_results .results-group-cpt-badges .results-group-title span,
+.search_results .results-group-cpt-quest .results-group-title span,
+.search_results .results-group-cpt-tribe_event_series .results-group-title span,
+.search_results .results-group-cpt-tribe_events .results-group-title span,
+.search_results .results-group-activity_comment .results-group-title span {
+    font-size: 0;
+}
+
+.search_results .results-group-posts .results-group-title span::before,
+.search_results .results-group-pages .results-group-title span::before,
+.search_results .results-group-cpt-badges .results-group-title span::before,
+.search_results .results-group-cpt-quest .results-group-title span::before,
+.search_results .results-group-cpt-tribe_event_series .results-group-title span::before,
+.search_results .results-group-cpt-tribe_events .results-group-title span::before,
+.search_results .results-group-activity_comment .results-group-title span::before {
+    font-size: 20px;
+}
+
+.search_results .results-group-posts .results-group-title span::before {
+    content: 'Stuff To Know';
+}
+
+.search_results .results-group-pages .results-group-title span::before {
+    content: 'Other LW Stuff';
+}
+
+.search_results .results-group-cpt-badges .results-group-title span::before {
+    content: 'More Badges';
+}
+
+.search_results .results-group-cpt-quest .results-group-title span::before {
+    content: 'Badges';
+}
+
+.search_results .results-group-cpt-tribe_event_series .results-group-title span::before {
+    content: 'Regular Events';
+}
+
+.search_results .results-group-cpt-tribe_events .results-group-title span::before {
+    content: 'Special Events';
+}
+
+.search_results .results-group-activity_comment .results-group-title span::before {
+    content: 'Tagged comments';
+}
+
+.my-profile .users-nav + .bb-profile-grid .profile.public h1.bb-profile-title {
+    font-size: 0;
+}
+
+.my-profile .users-nav + .bb-profile-grid .profile.public h1.bb-profile-title::before {
+    content: 'Your Profile';
+    font-size: 18px;
+}
+
+.tribe_events .event-tickets .tribe-tickets__rsvp-actions-wrapper .tribe-common-h2 {
+    display: none;
+}
+
+.tribe_events .event-tickets .tribe-tickets__rsvp-actions-wrapper .tribe-common-c-btn.booking-close,
+.tribe_events .event-tickets .tribe-tickets__rsvp-actions-wrapper .tribe-tickets__rsvp-actions-button-going {
+    font-size: 0 !important;
+}
+
+.tribe_events .event-tickets .tribe-tickets__rsvp-actions-wrapper .tribe-common-c-btn.booking-close::before {
+    content: 'Bookings Full';
+    font-size: 12px;
+}
+
+.tribe_events .event-tickets .tribe-tickets__rsvp-actions-wrapper .tribe-tickets__rsvp-actions-button-going::before {
+    content: 'Attend';
+    font-size: 12px;
+}
+/* LW Copy Tasks End */
+
+/* ticket - DEI footer displayed in both right hand column and at bottom of homepage - Start */
+.activity-sidebar-right >.site > footer, 
+.home-page >.site > footer {
+    display: none;
+}
+/* ticket - DEI footer displayed in both right hand column and at bottom of homepage - End */
+
+/* Online - Start */
+.is-logged-in #bp_core_whos_online_widget-2 .bb-online-login,
+.is-logged-out #bp_core_whos_online_widget-2 .bb-online-members-tabs,
+.is-logged-out #bp_core_whos_online_widget-2 .widget-content {
+    display: none;
+}
+
+.is-logged-out .bb-online-login {
+    padding: 25px 15px;
+    background-color: rgb(238, 248, 252);
+    border-radius: 6px;
+}
+
+.is-logged-out .bb-online-login a {
+    font-weight: 700;
+}
+
+
+.is-logged-out .bb-online-login .lock {
+    content: '';
+    background: url("/wp-content/themes/buddyboss-theme-child/assets/images/lock.svg");
+    width: 14px;
+    height: 14px;
+    display: inline-block;
+    background-repeat: no-repeat;
+    margin-right: 4px;
+}
+
+/* Online - End */
+
+/* Home banner logged out Start */
+
+.lw-welcome-logged-out {
+    display: flex;
+    position: relative;
+    background-color: #e8eaf2;
+    border-color: #e8eaf2;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+@media (max-width: 991px) {
+    .lw-welcome-logged-out {
+        flex-direction: column-reverse;
+        overflow: inherit;
+    }
+}
+
+.lw-welcome-logged-out::before,
+.lw-welcome-logged-out::after {
+    content: "";
+    display: table;
+}
+
+.lw-welcome-logged-out::after {
+  clear: both;
+}
+
+.lw-welcome-logged-out .lw-welcome-close {
+    position: absolute;
+    right: 25px;
+    top: 18px;
+    font-size: 25px;
+    font-weight: 500;
+    z-index: 2;
+    cursor: pointer;
+}
+
+@media (max-width: 1200px) {
+    .lw-welcome-logged-out .lw-welcome-close {
+        top: 5px;
+    }
+}
+
+@media (max-width: 991px) {
+    .lw-welcome-logged-out .lw-welcome-close {
+        display: block;
+        top: 12px;
+    }
+}
+
+@media (max-width: 500px) {
+    .lw-welcome-logged-out .lw-welcome-close {
+        top: 5px;
+    }
+}
+
+.lw-welcome-logged-out .lw-welcome-image-left {
+    width: 50%;
+    float: left;
+    padding-right: 50px;
+}
+
+@media (max-width: 1200px) {
+    .lw-welcome-logged-out .lw-welcome-image-left {
+        padding-right: 20px;
+    }
+}
+
+@media (max-width: 991px) {
+    .lw-welcome-logged-out .lw-welcome-image-left {
+        width: 100%;
+        float: none;
+        padding-right: 0;
+    }
+}
+
+.lw-welcome-logged-out .lw-welcome-image-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 991px) {
+    .lw-welcome-logged-out .lw-welcome-image-left img {
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+}
+
+.lw-welcome-logged-out .lw-welcome-text-right {
+    position: relative;
+    overflow: hidden;
+    padding: 50px 60px;
+    width: 50%;
+    float: left;
+}
+
+@media (max-width: 1200px) {
+    .lw-welcome-logged-out .lw-welcome-text-right {
+        padding: 35px 20px;
+    }  
+}
+
+@media (max-width: 991px) {
+    .lw-welcome-logged-out .lw-welcome-text-right {
+        width: 100%;
+        float: none;
+    }
+}
+
+.lw-welcome-logged-out .lw-welcome-text-right::before {
+    content: '';
+    width: 100px;
+    height: 100px;
+    background: url("/wp-content/themes/buddyboss-theme-child/assets/images/lwtv-livestream-banner-left-alt@2x.webp");
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    right: -28px;
+    top: 2px;
+}
+
+.lw-welcome-logged-out .lw-welcome-text-right::after {
+    display: block;
+    content: '';
+    width: 70px;
+    height: 70px;
+    background: url("/wp-content/themes/buddyboss-theme-child/assets/images/welcome-experience-right.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    position: absolute;
+    left: -5px;
+    bottom: 0;
+}
+
+.lw-welcome-logged-out h2.lw-title {
+    position: relative;
+    color: #192F7C;
+    font-weight: 900;
+    font-size: 32px;
+    line-height: 24px;
+}
+
+.lw-welcome-logged-out h2.lw-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    width: 20px;
+    height: 20px;
+    margin-left: 4px;
+    background: url("/wp-content/themes/buddyboss-theme-child/assets/images/welcome-experience-exclamation-point.svg");
+    background-repeat: no-repeat;
+}
+
+.lw-welcome-logged-out p {
+    margin-bottom: 16px;
+    color: #474747;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.lw-welcome-logged-out .button {
+    background-color: #192F7C;
+    color: #FFF;
+    position: relative;
+    z-index: 2;
+}
+
+.lw-welcome-logged-out .button:hover,
+.lw-welcome-logged-out .button:focus,
+.lw-welcome-logged-out .button:active {
+    background-color: #213DA1;
+    color: #FFF;
+}
+
+/* Home banner logged out - End */
+
+/* ticket - LW Copy Tasks - Start */
+.bb-profile-grid #subnav #quest-personal-li #quest {
+    font-size: 0;
+    display: flex;
+}
+
+.bb-profile-grid #subnav #quest-personal-li #quest:before {
+    content: "Pins";
+    font-size: 14px;
+}
+
+.page-slug-stuff-to-do #groups-dir-list .bp-pagination.bottom {
+    display: none;
+}
+
+.page-slug-stuff-to-do .screen-content .viewing-all p,
+.page-slug-stuff-to-do .screen-content .viewing-personal p {
+    font-size: 13px;
+}
+/* ticket - LW Copy Tasks - End */
+
+/* ticket - Albums and Folders are available for Livewire admin accounts only - Start */
+.bb-profile-grid .bb-media-container .user-subnav #albums-personal-li,
+.bb-profile-grid .bb-media-container .album-actions-wrap #bb-create-album {
+    display: none;
+}
+
+.user-role-administrator .bb-profile-grid .bb-media-container .user-subnav #albums-personal-li,
+.user-role-administrator .bb-profile-grid .bb-media-container .album-actions-wrap #bb-create-album {
+    display: block;
+}
+/* ticket - Albums and Folders are available for Livewire admin accounts only - End */
+
+/* Other code - Start */
+#page #buddypress #item-body .bp-profile-wrapper #subnav.user-subnav #edit-personal-li #edit {
+    font-size: 0;
+}
+
+#page #buddypress #item-body .bp-profile-wrapper #subnav.user-subnav #edit-personal-li #edit::after {
+    display: block;
+    content: 'Edit Profile info';
+    font-size: 14px;
+}
+
+#tribe-widget-events-week-2 .tribe-events-pro .tribe-events-pro-week-mobile-events__event {
+    padding: 0;
+}
+/* Other code -End */
+
+/* ticket - Stuff to know: Landscape view has an additional menu - Start */
+.bb-template-v2 .bb-mobile-panel-wrapper .main-navigation .mobile-menu .menu-item .sub-menu a {
+    background-color: #FFF;
+}
+
+.bb-template-v2 .bb-mobile-panel-wrapper .main-navigation .mobile-menu .sub-menu .menu-item.current-menu-item a {
+    background-color: rgb(33, 61, 161);
+    color: #FFF;
+}
+
+/* ticket - Stuff to know: Landscape view has an additional menu - End */
+
+/* Bin css End */
+
+
+/* Tim css Start */
+
+/* ticket - Community: alert icon colour is incorrect - Start */
+.type-video iframe {
+    max-width: 100%;
+}
+/* ticket - Community: alert icon colour is incorrect - End */
+
+/* ticket - Notification options - Start */
+body.notifications #dir-filters option[value*="bb_groups_new_invite"],
+body.notifications #dir-filters option[value="bb_following_new"],
+body.notifications #dir-filters option[value="bb_messages_new"],
+body.notifications #dir-filters option[value="bb_groups_promoted"] {
+    display: none;
+}
+/* ticket - Notification options - End */
+
+/* ticket - Register page layout should match login - Start */
+.register-page .lw-form-group label {
+    color: #767676;
+}
+.register-page.lw-wrapper .lw-width50.lw-white-bg .lw-form-frame-inner div h2 {
+    margin-bottom: 8px;
+}
+
+.register-page.lw-wrapper .lw-width50.lw-white-bg .lw-form-frame-inner .lw-form-group.lw-checkbox-custome h2 {
+    color: #767676;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.register-page.lw-wrapper .lw-width50.lw-white-bg .lw-form-frame-inner .lw-form-group.lw-checkbox-custome .checkmark {
+    top: -2px;
+}
+
+.lw-forma-wrapper .lw_tabcontent .lw-form-group label.error,
+.lw-forma-wrapper .lw_tabcontent .lw-form-group div.error {
+    color: #F00;
+    margin-bottom: 16px;
+}
+
+.lw-forma-wrapper .lw_tabcontent .lw-form-group label.error,
+.lw-forma-wrapper .lw_tabcontent .lw-form-group div.error {
+    @media (max-width: 1199px) {
+        width: auto;
+    }
+}
+/* ticket - Register page layout should match login - End */
+
+/* ticket - Global search only for majority of the site - Start */
+body.groups #buddypress .bp-generic-meta.action .group-button.button {
+    display: none;
+}
+
+.groups-header #cover-image-container #item-header-content .group-actions-absolute >div .generic-button:not(.group-button) {
+    display: none;
+}
+
+#groups-list.bp-list.grid .list-wrap div.item {
+    padding-bottom: 20px;
+}
+
+.bb-template-v2 .tribe-events-widget div.tribe-events-widget-events-list__view-more a.tribe-events-widget-events-list__view-more-link {
+    font: 0/1 a;
+}
+
+.bb-template-v2 .tribe-events-widget div.tribe-events-widget-events-list__view-more a.tribe-events-widget-events-list__view-more-link::after {
+    content: "All Events";
+    font-family: var(--tec-font-family-sans-serif);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 20px;
+}
+
+.bp-profile-content .profile:not(.public) h2.screen-heading {
+    font: 0/1 a;
+}
+
+.bp-profile-content .profile:not(.public) h2.screen-heading::after {
+    content: "Edit Your Profile";
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.1;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+/* LW Copy Tasks Start */
+
+
+/* Tim css End */
